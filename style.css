@@ -1,0 +1,125 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.main{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background-image: url("images/hero_background.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.main::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    height: 12vh;
+    margin: auto;
+    position: relative;
+    z-index: 5;
+    
+}
+
+.ENGLISH_NAV{
+    max-width: 10vw;
+    max-height: 100%;
+}
+.logo img{
+    width: 11vw;
+    max-height: 100%;
+    
+}
+
+
+#sign{
+    font-size: clamp(0.1rem,1.3vw, 2rem);
+    background-color: #e50914;
+    color: white;
+    border: none;
+    font-family: inherit;
+    padding: clamp(0.05rem,0.5vw,2rem) clamp(0.1rem,1.2vw,3rem);
+    border-radius: clamp(0rem,0.45vw,2rem);
+
+}
+.nav_buttons{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero{
+    color: white;
+    position: relative;
+    z-index: 8;
+    font-family: "Martel Sans", "Poppins";
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+    text-align: center;
+    max-width: 95%;
+    margin: auto;
+}
+
+.heading1{
+    font-size: clamp(2rem,3vw,10rem);
+    font-weight: 1000;
+    max-width: 44%;
+
+}
+.heading1 .heading2{
+    font-size: clamp(1.2rem,1.1vw,8rem);
+    font-weight: 800;
+    margin-bottom: 3%;
+}
+.heading1 p{
+    font-size: clamp(1rem,0.8vw,5rem);
+    font-weight: 500;
+}
+
+.main_signup{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 1%;
+    max-width: 100%;
+    gap: 8px;
+}
+
+#emailmain{
+    font-size: clamp(1rem,2vw,7rem);
+    background-color: rgba(21, 20, 19, 0.5);
+    font-family: "Martel Sans", "Poppins";
+    text-align: left;
+    /* padding-left: 2%;
+    margin: 0px; */
+
+}
+
+.get_started{
+    font-size: clamp(1rem,1.6vw,7rem);
+    color: white;
+    background-color: #e50914;
+    padding-top: 3%;
+    padding-bottom: 3%;
+    padding-left: 15px;
+    padding-right: 25px;
+    border-radius: 7%;
+}
